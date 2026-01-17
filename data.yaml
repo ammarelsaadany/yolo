@@ -1,0 +1,15 @@
+names:
+- half pound
+- one pound
+- quarter pound
+- quatrer pound
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: egyptian-coins-q1cmc
+  url: https://universe.roboflow.com/yolo-jfs9i/egyptian-coins-q1cmc/dataset/2
+  version: 2
+  workspace: yolo-jfs9i
+test: ../test/images
+train: ../train/images
+val: ../valid/images
